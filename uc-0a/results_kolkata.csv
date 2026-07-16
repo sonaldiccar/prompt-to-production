@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+KM-202401,Streetlight,Standard,"Classified as Streetlight based on mention of ""lamp"" in the description.",
+KM-202402,Other,Standard,"Classified as Other. Description: ""historic tram road cobblestones broken up by cable laying work."".",NEEDS_REVIEW
+KM-202405,Other,Standard,"Classified as Other. Description: ""wedding band playing near tagore museum at 11pm. festival season"".",NEEDS_REVIEW
+KM-202409,Pothole,Standard,"Classified as Pothole based on mention of ""pothole"" in the description.",
+KM-202410,Pothole,Standard,"Classified as Pothole based on mention of ""pothole"" in the description.",
+KM-202411,Pothole,Standard,"Classified as Pothole based on mention of ""pothole"" in the description.",
+KM-202415,Drain Blockage,Standard,"Classified as Drain Blockage based on mention of ""drain"" in the description.",
+KM-202418,Waste,Standard,"Classified as Waste based on mention of ""waste"" in the description.",
+KM-202421,Pothole,Urgent,"Classified as Pothole based on mention of ""pit"" in the description.",
+KM-202422,Other,Standard,"Classified as Other. Description: ""road surface buckled near bridge. structural concern raised."".",NEEDS_REVIEW
+KM-202426,Heritage Damage,Standard,"Classified as Heritage Damage based on mention of ""heritage"" in the description.",
+KM-202430,Other,Low,"Classified as Other. Description: ""road subsided near gas pipeline. gas leak smell reported too."".",NEEDS_REVIEW
+KM-202434,Heritage Damage,Standard,"Classified as Heritage Damage based on mention of ""heritage"" in the description.",
+KM-202436,Streetlight,Standard,"Classified as Streetlight based on mention of ""dark"" in the description.",
+KM-202438,Heritage Damage,Standard,"Classified as Heritage Damage based on mention of ""heritage"" in the description.",
